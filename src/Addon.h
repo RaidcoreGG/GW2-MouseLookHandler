@@ -20,7 +20,7 @@
 /// GetAddonDef:
 /// 	Returns the addons definitions.
 ///----------------------------------------------------------------------------------------------------
-extern "C" __declspec(dllexport) AddonDefinition* GetAddonDef();
+extern "C" __declspec(dllexport) AddonDefinition_t* GetAddonDef();
 
 ///----------------------------------------------------------------------------------------------------
 /// Addon Namespace
@@ -31,7 +31,7 @@ namespace Addon
 	/// Load:
 	/// 	Entry point.
 	///----------------------------------------------------------------------------------------------------
-	void Load(AddonAPI* aApi);
+	void Load(AddonAPI_t* aApi);
 
 	///----------------------------------------------------------------------------------------------------
 	/// Unload:

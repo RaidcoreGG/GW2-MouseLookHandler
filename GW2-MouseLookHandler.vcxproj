@@ -22,13 +22,13 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>MultiByte</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
   </PropertyGroup>
@@ -69,8 +69,8 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PreBuildEvent>
-      <Command>CALL $(SolutionDir)Scripts\remoteurl.bat
-CALL $(SolutionDir)Scripts\version.bat</Command>
+      <Command>CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)src"
+CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)src"</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -92,8 +92,8 @@ CALL $(SolutionDir)Scripts\version.bat</Command>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PreBuildEvent>
-      <Command>CALL $(SolutionDir)Scripts\remoteurl.bat
-CALL $(SolutionDir)Scripts\version.bat</Command>
+      <Command>CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)src"
+CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)src"</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -110,17 +110,6 @@ CALL $(SolutionDir)Scripts\version.bat</Command>
     <ClInclude Include="src\nlohmann\json.hpp" />
     <ClInclude Include="src\Remote.h" />
     <ClInclude Include="src\resource.h" />
-    <ClInclude Include="src\Util\src\Base64.h" />
-    <ClInclude Include="src\Util\src\CmdLine.h" />
-    <ClInclude Include="src\Util\src\DLL.h" />
-    <ClInclude Include="src\Util\src\Enums.h" />
-    <ClInclude Include="src\Util\src\Inputs.h" />
-    <ClInclude Include="src\Util\src\Memory.h" />
-    <ClInclude Include="src\Util\src\Paths.h" />
-    <ClInclude Include="src\Util\src\Resources.h" />
-    <ClInclude Include="src\Util\src\Strings.h" />
-    <ClInclude Include="src\Util\src\Time.h" />
-    <ClInclude Include="src\Util\src\Url.h" />
     <ClInclude Include="src\Version.h" />
   </ItemGroup>
   <ItemGroup>
@@ -130,16 +119,6 @@ CALL $(SolutionDir)Scripts\version.bat</Command>
     <ClCompile Include="src\imgui\imgui_draw.cpp" />
     <ClCompile Include="src\imgui\imgui_tables.cpp" />
     <ClCompile Include="src\imgui\imgui_widgets.cpp" />
-    <ClCompile Include="src\Util\src\Base64.cpp" />
-    <ClCompile Include="src\Util\src\CmdLine.cpp" />
-    <ClCompile Include="src\Util\src\DLL.cpp" />
-    <ClCompile Include="src\Util\src\Inputs.cpp" />
-    <ClCompile Include="src\Util\src\Memory.cpp" />
-    <ClCompile Include="src\Util\src\Paths.cpp" />
-    <ClCompile Include="src\Util\src\Resources.cpp" />
-    <ClCompile Include="src\Util\src\Strings.cpp" />
-    <ClCompile Include="src\Util\src\Time.cpp" />
-    <ClCompile Include="src\Util\src\Url.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="src\GW2-MouseLookHandler.rc" />
